@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NationalParks>
+
+    <NationalPark Rating="4.8">
+        <Name>Grand Canyon</Name>
+        <Phone>928-638-7888</Phone>
+        <Phone>928-638-7000</Phone>
+        <Address NearestAirport="Flagstaff">
+            <Number>1</Number>
+            <Street>S Entrance Road</Street>
+            <City>Grand Canyon</City>
+            <State>AZ</State>
+            <Zip>86023</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark Rating="4.9">
+        <Name>Chiricahua National Monument</Name>
+        <Phone>520-824-3560</Phone>
+        <Phone>877-444-6777</Phone>
+        <Address NearestAirport="Tucson International Airport">
+            <Number>12856</Number>
+            <Street>E Rhyolite Creek Road</Street>
+            <City>Willcox</City>
+            <State>AZ</State>
+            <Zip>85643</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark Rating="4.7">
+        <Name>Petrified Forest National Park</Name>
+        <Phone>928-524-6228</Phone>
+        <Address NearestAirport="Flagstaff Pulliam Airport">
+            <Number>1</Number>
+            <Street>Park Road</Street>
+            <City>Concho</City>
+            <State>AZ</State>
+            <Zip>86028</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark Rating="4.6">
+        <Name>Organ Pipe Cactus National Monument</Name>
+        <Phone>520-387-6849</Phone>
+        <Address NearestAirport="Phoenix Sky Harbor">
+            <Number>10</Number>
+            <Street>Organ Pipe Drive</Street>
+            <City>Ajo</City>
+            <State>AZ</State>
+            <Zip>85321</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark Rating="4.8">
+        <Name>Sunset Crater Volcano National Monument</Name>
+        <Phone>928-526-0502</Phone>
+        <Address>
+            <Number>6082</Number>
+            <Street>Sunset Crater Road</Street>
+            <City>Flagstaff</City>
+            <State>AZ</State>
+            <Zip>86004</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark Rating="4.8">
+    <Name>Canyon de Chelly National Monument</Name>
+        <Phone>928-674-5500</Phone>
+        <Address>
+            <Number>588</Number>
+            <Street>3rd Ave</Street>
+            <City>Chinle</City>
+            <State>AZ</State>
+            <Zip>86004</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark>
+    <Name>Wupatki National Monument</Name>
+        <Phone>928-679-2365</Phone>
+        <Address>
+            <Number>25137</Number>
+            <Street>N Sunset Crater Wupatki Loop Road</Street>
+            <City>Flagstaff</City>
+            <State>AZ</State>
+            <Zip>86004</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark>
+    <Name>Tonto National Monument</Name>
+        <Phone>928-467-2241</Phone>
+        <Address>
+            <Number>26260</Number>
+            <Street>N AZ Hwy 188</Street>
+            <City>Roosevelt</City>
+            <State>AZ</State>
+            <Zip>85545</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark Rating="4.8">
+    <Name>Montezuma Castle National Monument</Name>
+        <Phone>928-527-3322</Phone>
+        <Address>
+            <Number>2800</Number>
+            <Street>Montezuma Castle Hwy</Street>
+            <City>Camp Verde</City>
+            <State>AZ</State>
+            <Zip>86322</Zip>
+        </Address>
+    </NationalPark>
+
+    <NationalPark Rating="4.7">
+    <Name>Tumacacori National Historical Park</Name>
+        <Phone>928-526-0502</Phone>
+        <Address>
+            <Number>1891</Number>
+            <Street>E Frontage Rd</Street>
+            <City>Tumacacori</City>
+            <State>AZ</State>
+            <Zip>86004</Zip>
+        </Address>
+    </NationalPark>
+
+
+</NationalParks>

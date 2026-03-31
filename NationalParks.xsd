@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- this will be my xml scheme for National Parks following the figure in pdf -->
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- Root Element -->
+    <xs:element name="NationalParks">
+     <xs:complexType>
+      <xs:sequence>
+
+       <!-- National Parks Elements -->
+        <xs:element name="NationalPark" maxOccurs="unbounded">
+        <xs:complexType>
+        <xs:sequence>
+
+            <!-- Park names -->
+            <xs:element name="Name" type="xs:string"/>
+
+            <!-- Phone numbers, more than one can be done -->
+            <xs:element name="Phone" type="xs:string" maxOccurs="unbounded"/>
+
+            <!-- Address Element -->
+            <xs:element name="Address">
+             <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Number" type="xs:string"/>
+                <xs:element name="Street" type="xs:string"/>
+                <xs:element name="City" type="xs:string"/>
+                <xs:element name="State" type="xs:string"/>
+                <xs:element name="Zip" type="xs:string"/>
+              </xs:sequence>
+
+            <!-- other attributes i can include-->
+            <xs:attribute name="NearestAirport" type="xs:string" use="optional" />
+           </xs:complexType>
+          </xs:element>
+
+         </xs:sequence>
+
+         <!-- other attributes i can include-->
+         <xs:attribute name="Rating" type="xs:string" use="optional"/>
+
+        </xs:complexType>
+       </xs:element>
+
+      </xs:sequence>
+     </xs:complexType>
+    </xs:element>
+
+</xs:schema>

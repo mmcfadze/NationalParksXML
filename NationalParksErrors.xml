@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NationalParks>
+
+    <!-- error for missing the phone number -->
+    <NationalPark Rating="4.8">
+        <Name>Grand Canyon</Name>
+        <Address NearestAirport="Flagstaff">
+            <Number>1</Number>
+            <Street>S Entrance Road</Street>
+            <City>Grand Canyon</City>
+            <State>AZ</State>
+            <Zip>86023</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- error for two names -->
+    <NationalPark Rating="4.8">
+        <Name>Grand Canyon</Name>
+        <Name>Grand Canyon</Name>
+        <Phone>928-638-7888</Phone>
+        <Address NearestAirport="Flagstaff">
+            <Number>1</Number>
+            <Street>S Entrance Road</Street>
+            <City>Grand Canyon</City>
+            <State>AZ</State>
+            <Zip>86023</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- error for missing the zip code -->
+    <NationalPark Rating="4.8">
+        <Name>Grand Canyon</Name>
+        <Phone>928-638-7888</Phone>
+        <Address NearestAirport="Flagstaff">
+            <Number>1</Number>
+            <Street>S Entrance Road</Street>
+            <City>Grand Canyon</City>
+            <State>AZ</State>
+        </Address>
+    </NationalPark>
+
+    <!-- error for wrong attribute -->
+    <NationalPark boop="bop bam">
+        <Name>Grand Canyon</Name>
+        <Phone>928-638-7888</Phone>
+        <Address NearestAirport="Flagstaff">
+            <Number>1</Number>
+            <Street>S Entrance Road</Street>
+            <City>Grand Canyon</City>
+            <State>AZ</State>
+            <Zip>86023</Zip>
+        </Address>
+    </NationalPark>
+
+</NationalParks>
